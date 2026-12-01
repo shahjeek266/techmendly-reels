@@ -1,0 +1,9 @@
+Turn a wall of text into a clear table. 📊
+
+Try: "Compare these 3 options in a table. Columns: price, pros, cons. Keep each cell under 8 words."
+
+Tables make choices easy to see at a glance.
+
+Follow @techmendly for a new tech tip every day.
+
+#ai #chatgpt #claude #aitools #promptengineering #aitips #productivity #decisionmaking #techtips #techmendly

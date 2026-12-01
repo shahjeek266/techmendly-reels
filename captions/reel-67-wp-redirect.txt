@@ -1,0 +1,10 @@
+Don't let old links lead to a 404. 🔗
+
+1. Note the old URL and the new URL
+2. Use a redirect feature (a free plugin like Redirection, or your SEO plugin)
+3. Add old URL as source, new URL as target
+4. Open the old link to test it
+
+Follow @techmendly for a new tech tip every day.
+
+#wordpress #wordpresstips #website #webdesign #seo #404 #redirect #webmaster #techtips #techmendly

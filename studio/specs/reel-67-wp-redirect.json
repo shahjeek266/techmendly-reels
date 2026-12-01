@@ -1,0 +1,79 @@
+{
+ "id": "reel-67-wp-redirect",
+ "theme": "teal",
+ "cover": {
+  "lines": [
+   "Changed a",
+   "page link?",
+   "Add a redirect"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "WordPress fix"
+ },
+ "caption": "Don't let old links lead to a 404. \ud83d\udd17\n\n1. Note the old URL and the new URL\n2. Use a redirect feature (a free plugin like Redirection, or your SEO plugin)\n3. Add old URL as source, new URL as target\n4. Open the old link to test it\n\nFollow @techmendly for a new tech tip every day.\n\n#wordpress #wordpresstips #website #webdesign #seo #404 #redirect #webmaster #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "WORDPRESS",
+   "text": "Changed a page link? Old links now show 404.",
+   "hl": [
+    "404"
+   ],
+   "sub": "A redirect fixes that.",
+   "say": "Changed a page link? Old links now show an error four oh four. A redirect fixes that.",
+   "pad": 0.3
+  },
+  {
+   "type": "myth_fact",
+   "tag": "MYTH",
+   "myth": "Visitors will find the new page on their own.",
+   "fact": "They just see an error and leave.",
+   "say": "Myth. Visitors will find the new page on their own. Fact. They just see an error and leave.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "3 STEPS",
+   "title": "Add a redirect",
+   "items": [
+    "Open your redirect tool",
+    "Old link is the source",
+    "New link is the target"
+   ],
+   "say": "Three steps. Open your redirect tool. Put the old link as the source. And the new link as the target.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "TOOLS",
+   "chip": "FREE OPTION",
+   "title": "Use a redirect plugin",
+   "body": "A free plugin like Redirection, or your SEO plugin.",
+   "say": "Tip. A free plugin like Redirection can do this, and many SEO plugins have it too.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "TEST IT",
+   "left": {
+    "title": "Before",
+    "text": "Old link shows an error."
+   },
+   "right": {
+    "title": "After",
+    "text": "Old link opens the new page."
+   },
+   "say": "Then test it. Before, the old link shows an error. After, it opens the new page.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for the next time you rename a page. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

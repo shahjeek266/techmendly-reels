@@ -1,0 +1,11 @@
+Let a schedule remind you, so you don't have to. ⏰
+
+1. Trigger: every Monday at 9 AM
+2. Action: send yourself an email
+3. Turn it on
+
+A free tool like Zapier or Make can do this.
+
+Follow @techmendly for a new tech tip every day.
+
+#automation #nocode #zapier #make #productivity #workflow #timemanagement #smallbusiness #techtips #techmendly

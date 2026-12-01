@@ -379,6 +379,10 @@
     {
       "id": "reel-65-safety-urgent-request",
       "status": "pending"
+    },
+    {
+      "id": "reel-66-ai-table",
+      "status": "pending"
     }
   ]
 }

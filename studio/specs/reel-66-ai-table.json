@@ -1,0 +1,10 @@
+{"id":"reel-66-ai-table","theme":"dark",
+"cover":{"lines":["Comparing","options?","Ask AI for a table"],"hl":[2],"pill":"AI tip"},
+"caption":"Turn a wall of text into a clear table. 📊\n\nTry: \"Compare these 3 options in a table. Columns: price, pros, cons. Keep each cell under 8 words.\"\n\nTables make choices easy to see at a glance.\n\nFollow @techmendly for a new tech tip every day.\n\n#ai #chatgpt #claude #aitools #promptengineering #aitips #productivity #decisionmaking #techtips #techmendly",
+"scenes":[
+{"type":"hook","tag":"AI TIP","text":"Stop reading five paragraphs to compare three options.","hl":["compare three options"],"sub":"Ask for a table instead.","say":"Stop reading five paragraphs to compare three options. Ask for a table instead.","pad":0.3},
+{"type":"chat","tag":"TRY THIS","title":"Ask for a table","user":"Compare these 3 laptops in a table: price, pros, cons.","reply":"| Laptop | Price | Pros | Cons |\nA, B and C side by side.\nOne row each. Easy to scan.","hl":["in a table"],"say":"Try this. Ask the AI to compare your options in a table, with the columns you care about.","pad":1.0},
+{"type":"steps","tag":"3 STEPS","title":"Get a useful table","items":["List the options to compare","Name the columns you want","Limit the words per cell"],"say":"Three steps. List the options to compare. Name the columns you want. Then limit the words per cell.","pad":0.5},
+{"type":"compare","tag":"THE RESULT","left":{"title":"Long answer","text":"You hunt for the facts."},"right":{"title":"Table","text":"Differences jump out."},"say":"A long answer makes you hunt for the facts. A table makes the differences jump out.","pad":0.5},
+{"type":"tip","tag":"CHECK IT","chip":"STAY SAFE","title":"Verify prices and specs","body":"AI can be wrong. Check key numbers yourself.","say":"One warning. AI can be wrong, so check key numbers like prices yourself.","pad":0.5},
+{"type":"outro","text":"Follow @techmendly","sub":"A new tech tip every day","pad":0.3,"say":"Save this for your next big decision. Follow TechMendly for a new tech tip every day."}]}

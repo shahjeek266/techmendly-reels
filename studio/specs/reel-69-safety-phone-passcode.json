@@ -1,0 +1,71 @@
+{
+ "id": "reel-69-safety-phone-passcode",
+ "theme": "light",
+ "cover": {
+  "lines": [
+   "Is your phone",
+   "passcode 1234?",
+   "Fix it today"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Stay safe"
+ },
+ "caption": "Your phone holds your email, bank apps and photos. \ud83d\udd12\n\n1. Use a 6+ digit passcode, or a longer one\n2. Avoid birthdays and 123456\n3. Set auto-lock to a short time\n4. Add Face or fingerprint unlock for speed\n\nFollow @techmendly for a new tech tip every day.\n\n#cybersecurity #onlinesafety #phonesecurity #privacy #iphone #android #passcode #staysafe #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "STAY SAFE",
+   "text": "Is your phone passcode easy to guess?",
+   "hl": [
+    "easy to guess"
+   ],
+   "sub": "Fix it in a minute.",
+   "say": "Is your phone passcode easy to guess? Fix it in a minute.",
+   "pad": 0.3
+  },
+  {
+   "type": "compare",
+   "tag": "WEAK VS STRONG",
+   "left": {
+    "title": "Weak",
+    "text": "1234 or your birthday."
+   },
+   "right": {
+    "title": "Stronger",
+    "text": "6+ random digits, or longer."
+   },
+   "say": "Weak is one two three four, or your birthday. Stronger is six or more random digits, or even longer.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "3 STEPS",
+   "title": "Lock it down",
+   "items": [
+    "Set a longer passcode",
+    "Use a short auto-lock time",
+    "Add Face or fingerprint unlock"
+   ],
+   "say": "Three steps. Set a longer passcode. Use a short auto-lock time. Then add face or fingerprint unlock for speed.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "WHY",
+   "chip": "GOOD TO KNOW",
+   "title": "Face unlock keeps it easy",
+   "body": "You type the long code only now and then.",
+   "say": "With face or fingerprint unlock, you rarely type the long code, so security stays easy.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this and change your passcode today. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}
