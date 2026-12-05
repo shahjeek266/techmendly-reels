@@ -1,0 +1,79 @@
+{
+ "id": "reel-71-wp-alt-text",
+ "theme": "dark",
+ "cover": {
+  "lines": [
+   "Images with",
+   "no description?",
+   "Add alt text"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "WordPress tip"
+ },
+ "caption": "Alt text describes an image for people using screen readers, and helps search engines understand it. \ud83d\uddbc\ufe0f\n\n1. Open Media in WordPress\n2. Click an image\n3. Fill in Alternative Text with a short description\n\nFor images already placed in a post, also check the image block's alt text.\n\nFollow @techmendly for a new tech tip every day.\n\n#wordpress #wordpresstips #accessibility #seo #website #webdesign #blogging #webmaster #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "WORDPRESS",
+   "text": "Can your website images be heard?",
+   "hl": [
+    "heard"
+   ],
+   "sub": "Screen readers need alt text.",
+   "say": "Can your website images be heard? Screen readers need alt text.",
+   "pad": 0.3
+  },
+  {
+   "type": "myth_fact",
+   "tag": "MYTH VS FACT",
+   "say": "Myth. The file name is enough. Fact. Alt text is what describes the image.",
+   "pad": 0.5,
+   "myth": "The file name is enough.",
+   "fact": "Alt text is what describes the image."
+  },
+  {
+   "type": "steps",
+   "tag": "3 STEPS",
+   "say": "In WordPress, open the Media library, click an image, and fill in the alternative text box.",
+   "pad": 0.5,
+   "title": "Add alt text",
+   "items": [
+    "Open the Media library",
+    "Click an image",
+    "Fill in Alternative Text"
+   ]
+  },
+  {
+   "type": "compare",
+   "tag": "WRITE IT WELL",
+   "say": "Don't write, image one. Say what is in it, like, baker placing bread in an oven.",
+   "pad": 0.5,
+   "left": {
+    "title": "Unhelpful",
+    "text": "IMG_4021"
+   },
+   "right": {
+    "title": "Helpful",
+    "text": "Baker placing bread in an oven"
+   }
+  },
+  {
+   "type": "tip",
+   "tag": "GOOD TO KNOW",
+   "say": "Images already inside a post may need their alt text edited in the image block too.",
+   "pad": 0.5,
+   "chip": "ALSO CHECK",
+   "title": "Existing posts",
+   "body": "Check the alt text in the image block too."
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this for your next upload. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}

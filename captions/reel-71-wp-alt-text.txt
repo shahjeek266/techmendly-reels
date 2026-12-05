@@ -1,0 +1,11 @@
+Alt text describes an image for people using screen readers, and helps search engines understand it. 🖼️
+
+1. Open Media in WordPress
+2. Click an image
+3. Fill in Alternative Text with a short description
+
+For images already placed in a post, also check the image block's alt text.
+
+Follow @techmendly for a new tech tip every day.
+
+#wordpress #wordpresstips #accessibility #seo #website #webdesign #blogging #webmaster #techtips #techmendly
