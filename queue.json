@@ -384,7 +384,9 @@
     },
     {
       "id": "reel-65-safety-urgent-request",
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-12-05T06:56:18Z",
+      "permalink": "https://www.instagram.com/reel/Dgjr1KMMbK1/"
     },
     {
       "id": "reel-66-ai-table",
