@@ -1,0 +1,11 @@
+Stop refreshing the shared folder. 📁
+
+1. Trigger: new file in a cloud folder
+2. Action: email yourself the name and link
+3. Test it, then turn it on
+
+A tool like Zapier or Make can do this (free plans have limits).
+
+Follow @techmendly for a new tech tip every day.
+
+#automation #nocode #zapier #make #productivity #workflow #googledrive #smallbusiness #techtips #techmendly

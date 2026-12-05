@@ -1,0 +1,95 @@
+{
+ "id": "reel-73-auto-new-file-alert",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Waiting for",
+   "a file?",
+   "Get an alert"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Free, in 3 steps"
+ },
+ "caption": "Stop refreshing the shared folder. \ud83d\udcc1\n\n1. Trigger: new file in a cloud folder\n2. Action: email yourself the name and link\n3. Test it, then turn it on\n\nA tool like Zapier or Make can do this (free plans have limits).\n\nFollow @techmendly for a new tech tip every day.\n\n#automation #nocode #zapier #make #productivity #workflow #googledrive #smallbusiness #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AUTOMATION",
+   "text": "Still checking that shared folder all day?",
+   "hl": [
+    "all day"
+   ],
+   "sub": "Get an alert instead.",
+   "say": "Still checking that shared folder all day? Get an alert instead.",
+   "pad": 0.3
+  },
+  {
+   "type": "flow",
+   "tag": "THE FLOW",
+   "say": "Open a tool like Zapier or Make. Choose a trigger, a new file in your folder. Then add an action, email yourself.",
+   "pad": 0.5,
+   "title": "Automation tool",
+   "cards": [
+    {
+     "kind": "Trigger",
+     "title": "New file in folder",
+     "sub": "Cloud storage",
+     "icon": "F",
+     "color": "blue"
+    },
+    {
+     "kind": "Action",
+     "title": "Send an email alert",
+     "sub": "File name and link",
+     "icon": "@",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "tag": "TURN IT ON",
+   "say": "Test it, then turn it on. When a file arrives, you get an email.",
+   "pad": 0.8,
+   "title": "Automation tool",
+   "cards": [
+    {
+     "kind": "Trigger",
+     "title": "New file in folder",
+     "sub": "Cloud storage",
+     "icon": "F",
+     "color": "blue"
+    },
+    {
+     "kind": "Action",
+     "title": "Send an email alert",
+     "sub": "File name and link",
+     "icon": "@",
+     "color": "orange"
+    }
+   ],
+   "toggle": {
+    "label": "Automation",
+    "done": "Alerts are on."
+   }
+  },
+  {
+   "type": "tip",
+   "tag": "USE IT FOR",
+   "say": "It's handy for client uploads, invoices, and team reports.",
+   "pad": 0.5,
+   "chip": "IDEAS",
+   "title": "Where it helps",
+   "body": "Client uploads, invoices, team reports."
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this for your next project. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}

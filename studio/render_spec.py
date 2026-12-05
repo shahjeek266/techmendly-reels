@@ -206,7 +206,7 @@ def sc_flow(d, th, s, f, lt):
     cards = s["cards"]; n = len(cards); tg = s.get("toggle")
     x0, y0, x1 = 40, 280, 1040
     ch = 150; gap = 38; top = y0 + 130
-    bottom = top + n * ch + (n - 1) * gap + (230 if tg else 60)
+    bottom = top + n * ch + (n - 1) * gap + (300 if tg else 60)
     d.rounded_rectangle((x0, y0, x1, bottom), radius=30, fill=(255, 255, 255), outline=th["cardline"], width=3)
     d.rounded_rectangle((x0, y0, x1, y0 + 90), radius=30, fill=(244, 245, 247)); d.rectangle((x0, y0 + 60, x1, y0 + 90), fill=(244, 245, 247))
     d.line((x0 + 1, y0 + 90, x1 - 1, y0 + 90), fill=(225, 228, 232), width=2)

@@ -415,6 +415,10 @@
     {
       "id": "reel-72-safety-lock-screen",
       "status": "pending"
+    },
+    {
+      "id": "reel-73-auto-new-file-alert",
+      "status": "pending"
     }
   ]
 }
