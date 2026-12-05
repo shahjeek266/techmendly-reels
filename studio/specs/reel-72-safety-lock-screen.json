@@ -1,0 +1,82 @@
+{
+ "id": "reel-72-safety-lock-screen",
+ "theme": "teal",
+ "cover": {
+  "lines": [
+   "Leaving your",
+   "desk?",
+   "Lock it first"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Stay safe"
+ },
+ "caption": "Two keys protect your screen when you step away. \ud83d\udd12\n\nWindows: Windows key + L\nMac: Control + Command + Q\n\nMake sure a password is required to unlock.\n\nFollow @techmendly for a new tech tip every day.\n\n#cybersecurity #onlinesafety #windows #mac #keyboardshortcuts #officetips #privacy #staysafe #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "STAY SAFE",
+   "text": "Walking away with your screen open?",
+   "hl": [
+    "open"
+   ],
+   "sub": "Lock it in one second.",
+   "say": "Walking away with your screen open? Lock it in one second.",
+   "pad": 0.3
+  },
+  {
+   "type": "tip",
+   "tag": "WINDOWS",
+   "say": "On Windows, press the Windows key and L.",
+   "pad": 0.5,
+   "chip": "WINDOWS",
+   "title": "Lock instantly",
+   "code": "Windows key + L",
+   "body": "Your apps stay open behind the lock."
+  },
+  {
+   "type": "tip",
+   "tag": "MAC",
+   "say": "On a Mac, press Control, Command and Q.",
+   "pad": 0.5,
+   "chip": "MAC",
+   "title": "Lock instantly",
+   "code": "Control + Command + Q",
+   "body": "Your work stays where you left it."
+  },
+  {
+   "type": "steps",
+   "tag": "MAKE IT COUNT",
+   "say": "Make it count. Require a password to unlock, set a short screen timeout, and build the habit.",
+   "pad": 0.5,
+   "title": "Make it count",
+   "items": [
+    "Require a password",
+    "Set a short screen timeout",
+    "Lock every time you stand"
+   ]
+  },
+  {
+   "type": "compare",
+   "tag": "THE DIFFERENCE",
+   "say": "An open screen lets anyone nearby read your email. A locked one asks for your password.",
+   "pad": 0.5,
+   "left": {
+    "title": "Open screen",
+    "text": "Anyone nearby can read your email."
+   },
+   "right": {
+    "title": "Locked screen",
+    "text": "Asks for your password first."
+   }
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Share this with a coworker. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}
