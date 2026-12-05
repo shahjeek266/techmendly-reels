@@ -1,0 +1,83 @@
+{
+ "id": "reel-70-ai-quiz-me",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Studying",
+   "something?",
+   "Let AI quiz you"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "AI tip"
+ },
+ "caption": "Don't just reread. Test yourself. \ud83e\udde0\n\nTry: \"Quiz me on [topic]. Ask one question at a time, wait for my answer, then correct me.\"\n\nPaste your own notes for better questions, and double-check anything important.\n\nFollow @techmendly for a new tech tip every day.\n\n#ai #chatgpt #claude #aitools #aitips #studytips #learning #productivity #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AI TIP",
+   "text": "Rereading your notes again? Try this instead.",
+   "hl": [
+    "instead"
+   ],
+   "sub": "Let AI quiz you.",
+   "say": "Rereading your notes again? Try this instead. Let AI quiz you.",
+   "pad": 0.3
+  },
+  {
+   "type": "chat",
+   "tag": "TRY THIS",
+   "say": "Type this. Quiz me on this topic. Ask one question at a time, wait for my answer, then correct me.",
+   "pad": 1.0,
+   "title": "AI Assistant",
+   "user": "Quiz me on web basics. One question at a time. Wait, then correct me.",
+   "reply": "Question 1:\nWhat does a web browser do?\nType your answer first.",
+   "hl": [
+    "question 1"
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "MAKE IT BETTER",
+   "say": "To make it better, paste your notes, choose a level, and ask for a recap of your weak spots.",
+   "pad": 0.5,
+   "title": "Better practice",
+   "items": [
+    "Paste your own notes",
+    "Choose easy or hard",
+    "Ask for your weak spots"
+   ]
+  },
+  {
+   "type": "compare",
+   "tag": "WHY IT HELPS",
+   "say": "Rereading can feel familiar. Answering shows what you actually remember.",
+   "pad": 0.5,
+   "left": {
+    "title": "Rereading",
+    "text": "Feels familiar."
+   },
+   "right": {
+    "title": "Answering",
+    "text": "Shows what you remember."
+   }
+  },
+  {
+   "type": "tip",
+   "tag": "CHECK IT",
+   "say": "AI can make mistakes, so check important answers against your source.",
+   "pad": 0.5,
+   "chip": "HEADS UP",
+   "title": "Check key answers",
+   "body": "AI can be wrong. Compare with your source."
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this for your next study session. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}
