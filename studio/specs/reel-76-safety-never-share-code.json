@@ -1,0 +1,64 @@
+{
+ "id": "reel-76-safety-never-share-code",
+ "theme": "teal",
+ "cover": {
+  "lines": [
+   "Someone asks",
+   "for your code?",
+   "Never share it"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Safety tip"
+ },
+ "caption": "One-time codes by text or app prove it's you. Keep them private. \ud83d\udd10\n\n- A real company won't ask you to read out a code\n- Not on a call, not in a chat, not by reply\n- If asked, stop and hang up\n- Then contact the company yourself using the number on its official site\n\nFollow @techmendly for a new tech tip every day.\n\n#cybersecurity #onlinesafety #scamalert #twofactor #phishing #staysafeonline #privacy #infosec #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "SAFETY",
+   "text": "A stranger asks for your text message code.",
+   "hl": [
+    "code"
+   ],
+   "sub": "Don't give it.",
+   "say": "A stranger asks for your text message code. Don't give it.",
+   "pad": 0.3
+  },
+  {
+   "type": "myth_fact",
+   "tag": "MYTH VS FACT",
+   "myth": "Support needs my code to help me.",
+   "fact": "A real company won't ask you to read it out.",
+   "say": "Myth. Support needs my code to help me. Fact. A real company won't ask you to read it out.",
+   "pad": 0.5
+  },
+  {
+   "type": "stat",
+   "tag": "THE RULE",
+   "big": "Never",
+   "label": "share a one-time code with anyone",
+   "say": "The rule is simple. Never share a one-time code with anyone.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "IF ASKED",
+   "title": "What to do",
+   "items": [
+    "Stop. Don't read it out",
+    "Hang up or close the chat",
+    "Contact the company yourself"
+   ],
+   "say": "If someone asks, stop. Hang up or close the chat. Then contact the company yourself, using the number on its official website.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Share this with someone who might get that call. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}

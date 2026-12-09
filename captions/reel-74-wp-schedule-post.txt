@@ -1,0 +1,12 @@
+Schedule a WordPress post so it goes live when your readers are online. ⏰
+
+1. Open your post in the editor
+2. In Settings, click the Publish date (it says Immediately)
+3. Pick a date and time
+4. Click Schedule
+
+Check the time zone in Settings > General first.
+
+Follow @techmendly for a new tech tip every day.
+
+#wordpress #wordpresstips #blogging #contentplanning #website #webdesign #contentcreator #webmaster #techtips #techmendly

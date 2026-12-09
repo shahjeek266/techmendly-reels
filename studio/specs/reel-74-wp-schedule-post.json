@@ -1,0 +1,73 @@
+{
+ "id": "reel-74-wp-schedule-post",
+ "theme": "dark",
+ "cover": {
+  "lines": [
+   "Write it now,",
+   "publish it",
+   "later"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "WordPress tip"
+ },
+ "caption": "Schedule a WordPress post so it goes live when your readers are online. \u23f0\n\n1. Open your post in the editor\n2. In Settings, click the Publish date (it says Immediately)\n3. Pick a date and time\n4. Click Schedule\n\nCheck the time zone in Settings > General first.\n\nFollow @techmendly for a new tech tip every day.\n\n#wordpress #wordpresstips #blogging #contentplanning #website #webdesign #contentcreator #webmaster #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "WORDPRESS",
+   "text": "Posting at midnight just to be on time?",
+   "hl": [
+    "midnight"
+   ],
+   "sub": "Schedule it instead.",
+   "say": "Posting at midnight just to be on time? Schedule it instead.",
+   "pad": 0.3
+  },
+  {
+   "type": "steps",
+   "tag": "3 STEPS",
+   "title": "Schedule a post",
+   "items": [
+    "Click the Publish date",
+    "Pick a date and time",
+    "Click Schedule"
+   ],
+   "say": "In the editor, click the publish date. Pick a date and time. Then click Schedule.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "BUTTON CHANGES",
+   "left": {
+    "title": "Publish now",
+    "text": "Goes live right away."
+   },
+   "right": {
+    "title": "Schedule",
+    "text": "Goes live at your time."
+   },
+   "say": "Once you pick a future date, the Publish button changes to Schedule. Your post waits, then goes live on time.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "CHECK THIS",
+   "chip": "TIME ZONE",
+   "title": "Check your time zone",
+   "code": "Settings > General",
+   "body": "Wrong zone, wrong publish time.",
+   "say": "Check your time zone first. It is in Settings, then General. A wrong zone means a wrong publish time.",
+   "shown": "Check your time zone first. It's in Settings > General.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this for your next post. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}

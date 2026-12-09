@@ -1,0 +1,71 @@
+{
+ "id": "reel-75-ai-paste-error",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Got an",
+   "error message?",
+   "Paste it to AI"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "AI tip"
+ },
+ "caption": "Don't describe the error from memory. Paste it. \ud83d\udd0d\n\nTry: \"I got this error: [paste exact message]. I was doing [what you did]. Explain it simply and give me steps to try.\"\n\nAdd what device or app you use. Never paste passwords or private data, and back up before big fixes.\n\nFollow @techmendly for a new tech tip every day.\n\n#ai #chatgpt #claude #aitools #aitips #troubleshooting #techsupport #productivity #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AI TIP",
+   "text": "An error message appeared. Now what?",
+   "hl": [
+    "error"
+   ],
+   "sub": "Paste it into AI.",
+   "say": "An error message appeared. Now what? Paste it into AI.",
+   "pad": 0.3
+  },
+  {
+   "type": "chat",
+   "tag": "TRY THIS",
+   "title": "AI Assistant",
+   "user": "Error: \"Connection timed out\" when I upload. Explain simply, give steps.",
+   "reply": "It means the upload took too long.\nStep 1: check your internet.\nStep 2: try a smaller file.",
+   "hl": [
+    "step 1"
+   ],
+   "say": "Copy the exact error. Tell the AI what you were doing. Ask for a simple explanation and steps to try.",
+   "pad": 1.0
+  },
+  {
+   "type": "compare",
+   "tag": "EXACT WINS",
+   "left": {
+    "title": "Vague",
+    "text": "It's broken."
+   },
+   "right": {
+    "title": "Exact",
+    "text": "The full message plus what you did."
+   },
+   "say": "Vague details get vague answers. The exact message plus what you were doing gets useful steps.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "STAY SAFE",
+   "chip": "HEADS UP",
+   "title": "Remove private details",
+   "body": "No passwords. Hide names and emails.",
+   "say": "Before you paste, remove passwords and private details. Then try one step at a time.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this for the next error. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}

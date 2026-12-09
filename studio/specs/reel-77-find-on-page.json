@@ -1,0 +1,70 @@
+{
+ "id": "reel-77-find-on-page",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Find any word",
+   "on a page",
+   "in 1 second"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Shortcut"
+ },
+ "caption": "Stop scrolling to find one word. \ud83d\udd0e\n\nWindows: Ctrl + F\nMac: Cmd + F\n\nType a word and it highlights every match. Press Enter to jump to the next one.\n\nWorks in most browsers, PDFs and documents.\n\nFollow @techmendly for a new tech tip every day.\n\n#shortcuts #keyboardshortcuts #productivity #windows #mac #chrome #lifehack #timesaver #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "SHORTCUT",
+   "text": "Scrolling forever to find one word?",
+   "hl": [
+    "one word"
+   ],
+   "sub": "There's a faster way.",
+   "say": "Scrolling forever to find one word? There's a faster way.",
+   "pad": 0.3
+  },
+  {
+   "type": "tip",
+   "tag": "WINDOWS",
+   "chip": "WINDOWS",
+   "title": "Find on page",
+   "code": "Ctrl + F",
+   "body": "Type a word to highlight every match.",
+   "say": "On Windows, press Control and F. Type a word and every match lights up.",
+   "shown": "On Windows, press Ctrl + F.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "MAC",
+   "chip": "MAC",
+   "title": "Find on page",
+   "code": "Cmd + F",
+   "body": "Same idea, same result.",
+   "say": "On a Mac, press Command and F.",
+   "shown": "On a Mac, press Cmd + F.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "BONUS",
+   "title": "Jump through matches",
+   "items": [
+    "Type your word",
+    "Press Enter for the next match",
+    "Press Esc to close"
+   ],
+   "say": "Type your word. Press Enter to jump to the next match. Press Escape when you're done.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this shortcut. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}
