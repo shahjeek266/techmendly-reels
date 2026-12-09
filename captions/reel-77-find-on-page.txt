@@ -1,0 +1,12 @@
+Stop scrolling to find one word. 🔎
+
+Windows: Ctrl + F
+Mac: Cmd + F
+
+Type a word and it highlights every match. Press Enter to jump to the next one.
+
+Works in most browsers, PDFs and documents.
+
+Follow @techmendly for a new tech tip every day.
+
+#shortcuts #keyboardshortcuts #productivity #windows #mac #chrome #lifehack #timesaver #techtips #techmendly
