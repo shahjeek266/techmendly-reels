@@ -38,16 +38,11 @@
    "pad": 0.5
   },
   {
-   "type": "compare",
+   "type": "tip",
    "tag": "WHY CHECK",
-   "left": {
-    "title": "Desktop",
-    "text": "Looks great on a big screen."
-   },
-   "right": {
-    "title": "Mobile",
-    "text": "Text or images may look off."
-   },
+   "chip": "MOBILE",
+   "title": "Check the mobile view",
+   "body": "Many visitors use a phone.",
    "say": "A page can look great on a computer and odd on a phone. Preview shows you both.",
    "pad": 0.5
   },
