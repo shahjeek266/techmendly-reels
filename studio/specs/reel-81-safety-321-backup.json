@@ -1,0 +1,72 @@
+{
+ "id": "reel-81-safety-321-backup",
+ "theme": "light",
+ "cover": {
+  "lines": [
+   "Lose your phone,",
+   "lose your files?",
+   "Try the 3-2-1 rule"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Safety tip"
+ },
+ "caption": "A simple backup rule: 3-2-1. 🔒\n\n3 copies of your important files\n2 different places (like your computer and an external drive)\n1 copy off-site, such as cloud storage\n\nCheck now and then that you can open a backup.\n\nFollow @techmendly for a new tech tip every day.\n\n#backup #datasafety #cybersecurity #onlinesafety #cloudstorage #digitalsafety #privacy #productivity #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "SAFETY",
+   "text": "One broken laptop shouldn't erase everything.",
+   "hl": [
+    "erase everything"
+   ],
+   "sub": "Use the 3-2-1 rule.",
+   "say": "One broken laptop shouldn't erase everything. Use the three, two, one rule.",
+   "shown": "One broken laptop shouldn't erase everything. Use the 3-2-1 rule.",
+   "pad": 0.3
+  },
+  {
+   "type": "steps",
+   "tag": "3-2-1",
+   "title": "The backup rule",
+   "items": [
+    "3 copies of your files",
+    "2 different places",
+    "1 copy off-site"
+   ],
+   "say": "Keep three copies of important files. Store them in two different places. And keep one copy off-site.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "EXAMPLE",
+   "left": {
+    "title": "At home",
+    "text": "Computer plus external drive."
+   },
+   "right": {
+    "title": "Off-site",
+    "text": "Cloud storage copy."
+   },
+   "say": "For example, your computer and an external drive at home, plus a copy in cloud storage.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "DON'T SKIP",
+   "chip": "TEST IT",
+   "title": "Open a backup now and then",
+   "body": "A backup you can't open isn't a backup.",
+   "say": "Once in a while, open a backup to make sure it works. A backup you can't open isn't a backup.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this and check your backups today. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}

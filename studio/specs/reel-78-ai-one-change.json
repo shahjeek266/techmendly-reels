@@ -1,0 +1,74 @@
+{
+ "id": "reel-78-ai-one-change",
+ "theme": "teal",
+ "cover": {
+  "lines": [
+   "AI answer",
+   "almost right?",
+   "Change one thing"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "AI tip"
+ },
+ "caption": "When AI is close, don't start over. Ask for one change at a time. 🎯\n\nTry: \"Keep everything, but make the tone friendlier.\"\nThen: \"Now shorten it to 80 words.\"\n\nOne clear change per message keeps the good parts and makes the result easier to steer.\n\nFollow @techmendly for a new tech tip every day.\n\n#ai #chatgpt #claude #aitools #aitips #prompts #productivity #writingtips #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AI TIP",
+   "text": "The AI answer is almost right. Start over?",
+   "hl": [
+    "almost right"
+   ],
+   "sub": "Don't. Change one thing.",
+   "say": "The AI answer is almost right. Start over? Don't. Change one thing.",
+   "pad": 0.3
+  },
+  {
+   "type": "chat",
+   "tag": "TRY THIS",
+   "title": "AI Assistant",
+   "user": "Keep everything, but make the tone friendlier.",
+   "reply": "Sure! Same content, warmer wording.\nHi Sam, thanks so much for waiting.",
+   "hl": [
+    "keep everything"
+   ],
+   "say": "Tell the AI what to keep, then name one change. For example, keep everything, but make the tone friendlier.",
+   "pad": 1.0
+  },
+  {
+   "type": "steps",
+   "tag": "LOOP",
+   "title": "Refine step by step",
+   "items": [
+    "Say what to keep",
+    "Ask for one change",
+    "Check, then repeat"
+   ],
+   "say": "Say what to keep. Ask for one change. Check the result, then repeat.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "WHY IT WORKS",
+   "left": {
+    "title": "Many changes",
+    "text": "Good parts get lost."
+   },
+   "right": {
+    "title": "One change",
+    "text": "Easy to steer and compare."
+   },
+   "say": "Many changes at once can wipe out the good parts. One change at a time is easier to steer.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this for your next prompt. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}

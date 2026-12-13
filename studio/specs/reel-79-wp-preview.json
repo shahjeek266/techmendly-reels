@@ -1,0 +1,71 @@
+{
+ "id": "reel-79-wp-preview",
+ "theme": "dark",
+ "cover": {
+  "lines": [
+   "Check your post",
+   "before you",
+   "hit Update"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "WordPress tip"
+ },
+ "caption": "Don't find mistakes after visitors do. 👀\n\n1. Open the post or page in the editor\n2. Click the Preview button at the top\n3. Choose Desktop, Tablet or Mobile\n4. Or open the preview in a new tab\n\nThen go back and click Update when it looks right.\n\nFollow @techmendly for a new tech tip every day.\n\n#wordpress #wordpresstips #website #webdesign #blogging #mobilefriendly #webmaster #smallbusiness #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "WORDPRESS",
+   "text": "Did you check how that page looks first?",
+   "hl": [
+    "check"
+   ],
+   "sub": "Use Preview.",
+   "say": "Did you check how that page looks first? Use Preview.",
+   "pad": 0.3
+  },
+  {
+   "type": "steps",
+   "tag": "3 STEPS",
+   "title": "Preview before updating",
+   "items": [
+    "Open the post in the editor",
+    "Click Preview at the top",
+    "Pick Desktop, Tablet or Mobile"
+   ],
+   "say": "Open the post in the editor. Click Preview at the top. Then pick desktop, tablet, or mobile.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "WHY CHECK",
+   "left": {
+    "title": "Desktop",
+    "text": "Looks great on a big screen."
+   },
+   "right": {
+    "title": "Mobile",
+    "text": "Text or images may look off."
+   },
+   "say": "A page can look great on a computer and odd on a phone. Preview shows you both.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "BONUS",
+   "chip": "NEW TAB",
+   "title": "Preview in a new tab",
+   "body": "See it like a real visitor would.",
+   "say": "You can also open the preview in a new tab to see it like a visitor. Then click Update when it looks right.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "say": "Save this before your next update. Follow TechMendly for a new tech tip every day.",
+   "pad": 0.3
+  }
+ ]
+}
