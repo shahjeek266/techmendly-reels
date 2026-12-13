@@ -39,16 +39,11 @@
    "pad": 0.5
   },
   {
-   "type": "compare",
+   "type": "tip",
    "tag": "EXAMPLE",
-   "left": {
-    "title": "At home",
-    "text": "Computer plus external drive."
-   },
-   "right": {
-    "title": "Off-site",
-    "text": "Cloud storage copy."
-   },
+   "chip": "EXAMPLE",
+   "title": "A simple setup",
+   "body": "Computer, external drive, and a cloud copy.",
    "say": "For example, your computer and an external drive at home, plus a copy in cloud storage.",
    "pad": 0.5
   },
