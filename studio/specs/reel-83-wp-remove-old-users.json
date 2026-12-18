@@ -30,8 +30,7 @@
    "tag": "WHERE",
    "title": "Review your users",
    "items": [
-    "Dashboard",
-    "Users",
+    "Dashboard > Users",
     "All Users",
     "Filter: Administrator"
    ],
@@ -42,14 +41,14 @@
    "type": "compare",
    "tag": "DECIDE",
    "left": {
-    "title": "Still needs access",
-    "text": "Keep, or lower the role."
-   },
-   "right": {
     "title": "Left or unknown",
     "text": "Remove the account."
    },
-   "say": "Does the person still need access? Keep them, or lower their role. If they left, or you don't know them, remove the account.",
+   "right": {
+    "title": "Still needs access",
+    "text": "Keep, or lower the role."
+   },
+   "say": "If someone left, or you don't know them, remove the account. If they still need access, keep them, or lower their role.",
    "pad": 0.5
   },
   {

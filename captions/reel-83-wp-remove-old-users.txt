@@ -1,0 +1,12 @@
+Check who can log in to your site. 🔐
+
+Dashboard > Users > All Users
+1. Look at every Administrator
+2. Remove people who no longer need access
+3. Lower roles where Admin isn't needed
+
+WordPress asks what to do with their posts. Reassign them first.
+
+Follow @techmendly for a new tech tip every day.
+
+#wordpress #wordpresstips #websecurity #webdesign #website #wpadmin #cybersecurity #smallbusiness #techtips #techmendly
