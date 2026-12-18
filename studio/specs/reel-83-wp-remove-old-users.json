@@ -1,0 +1,73 @@
+{
+ "id": "reel-83-wp-remove-old-users",
+ "theme": "teal",
+ "cover": {
+  "lines": [
+   "Old admin",
+   "still on your",
+   "WordPress?"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "WordPress"
+ },
+ "caption": "Check who can log in to your site. \ud83d\udd10\n\nDashboard > Users > All Users\n1. Look at every Administrator\n2. Remove people who no longer need access\n3. Lower roles where Admin isn't needed\n\nWordPress asks what to do with their posts. Reassign them first.\n\nFollow @techmendly for a new tech tip every day.\n\n#wordpress #wordpresstips #websecurity #webdesign #website #wpadmin #cybersecurity #smallbusiness #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "WORDPRESS",
+   "text": "Does an old freelancer still have admin access?",
+   "hl": [
+    "admin access"
+   ],
+   "sub": "Check in 1 minute.",
+   "say": "Does an old freelancer still have admin access to your site? Check in one minute.",
+   "pad": 0.3
+  },
+  {
+   "type": "steps",
+   "tag": "WHERE",
+   "title": "Review your users",
+   "items": [
+    "Dashboard",
+    "Users",
+    "All Users",
+    "Filter: Administrator"
+   ],
+   "say": "In your dashboard, open Users, then All Users. Filter by Administrator.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "DECIDE",
+   "left": {
+    "title": "Still needs access",
+    "text": "Keep, or lower the role."
+   },
+   "right": {
+    "title": "Left or unknown",
+    "text": "Remove the account."
+   },
+   "say": "Does the person still need access? Keep them, or lower their role. If they left, or you don't know them, remove the account.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "CAREFUL",
+   "chip": "BEFORE DELETE",
+   "title": "Posts need a new owner",
+   "code": "Reassign posts",
+   "body": "WordPress will ask. Pick yourself.",
+   "say": "When you delete a user, WordPress asks what to do with their posts. Reassign them to yourself so nothing is lost.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your next site check. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

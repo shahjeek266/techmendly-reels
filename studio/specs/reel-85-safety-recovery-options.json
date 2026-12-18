@@ -1,0 +1,70 @@
+{
+ "id": "reel-85-safety-recovery-options",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Locked out",
+   "one day?",
+   "Fix this now"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Safety"
+ },
+ "caption": "Make sure you can get back into your accounts. \ud83d\udd11\n\n1. Open your account's security settings\n2. Check the recovery email and phone number\n3. Remove old ones you no longer use\n\nStart with your main email account.\n\nFollow @techmendly for a new tech tip every day.\n\n#cybersecurity #onlinesafety #accountsecurity #privacy #security #passwords #safetytips #digitalsafety #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "SAFETY",
+   "text": "Lose your password. Is your recovery info current?",
+   "hl": [
+    "recovery info"
+   ],
+   "sub": "Check it today.",
+   "say": "If you lose your password, is your recovery info current? Check it today.",
+   "pad": 0.3
+  },
+  {
+   "type": "myth_fact",
+   "tag": "MYTH",
+   "myth": "I set it up years ago, so it's fine.",
+   "fact": "Old phone numbers and emails lock you out.",
+   "say": "Myth. I set it up years ago, so it's fine. Fact. Old phone numbers and emails can lock you out.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "3 STEPS",
+   "title": "Check recovery options",
+   "items": [
+    "Open security settings",
+    "Check email and phone",
+    "Remove old ones"
+   ],
+   "say": "Open your account's security settings. Check the recovery email and phone number. Remove old ones you no longer use.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "START WITH",
+   "left": {
+    "title": "Main email",
+    "text": "Other resets arrive here."
+   },
+   "right": {
+    "title": "Then the rest",
+    "text": "Banking, shops, social."
+   },
+   "say": "Start with your main email, because other password resets arrive there. Then check the rest.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this reminder. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

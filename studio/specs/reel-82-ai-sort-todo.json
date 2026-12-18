@@ -1,0 +1,68 @@
+{
+ "id": "reel-82-ai-sort-todo",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Messy to-do",
+   "list?",
+   "Let AI sort it"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "AI tip"
+ },
+ "caption": "Turn a brain dump into a plan. \ud83e\udde0\n\nPrompt: \"Sort these tasks into Do today, This week, Later. Put quick wins first.\"\nPaste your messy list under it.\n\nYou still decide. The AI just sorts.\n\nFollow @techmendly for a new tech tip every day.\n\n#ai #chatgpt #claude #aitools #aitips #productivity #todolist #planning #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AI TIP",
+   "text": "Your to-do list is a mess. Now what?",
+   "hl": [
+    "a mess"
+   ],
+   "sub": "Let AI sort it.",
+   "say": "Your to-do list is a mess. Now what? Let AI sort it.",
+   "pad": 0.3
+  },
+  {
+   "type": "chat",
+   "tag": "TRY THIS",
+   "title": "AI Assistant",
+   "user": "Sort these tasks: Do today, This week, Later. Quick wins first.",
+   "reply": "Do today\n- Reply to Sam\n- Pay invoice\nThis week\n- Update website",
+   "hl": [
+    "quick wins"
+   ],
+   "say": "Paste your messy list and ask the AI to sort it into groups. Do today, this week, later. Quick wins first.",
+   "pad": 1.0
+  },
+  {
+   "type": "steps",
+   "tag": "HOW",
+   "title": "Brain dump to plan",
+   "items": [
+    "Paste every task, no order",
+    "Name the groups you want",
+    "Ask for quick wins first"
+   ],
+   "say": "Paste every task, in any order. Name the groups you want. Ask for quick wins first.",
+   "pad": 0.5
+  },
+  {
+   "type": "myth_fact",
+   "tag": "REMEMBER",
+   "myth": "AI knows what matters most to me.",
+   "fact": "You know. Fix the order if it is wrong.",
+   "say": "Remember, the AI doesn't know what matters most to you. Check the order and fix it if it's wrong.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your next busy week. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "reel-84-browser-zoom",
+ "theme": "dark",
+ "cover": {
+  "lines": [
+   "Text too small",
+   "on a page?",
+   "Zoom in"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Shortcut"
+ },
+ "caption": "Make any page easier to read. \ud83d\udd0d\n\nZoom in: Ctrl + Plus (Mac: Cmd + Plus)\nZoom out: Ctrl + Minus (Mac: Cmd + Minus)\nReset: Ctrl + 0 (Mac: Cmd + 0)\n\nWorks in most browsers.\n\nFollow @techmendly for a new tech tip every day.\n\n#shortcuts #keyboardshortcuts #productivity #windows #mac #chrome #browser #lifehack #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "SHORTCUT",
+   "text": "Squinting at tiny text on a website?",
+   "hl": [
+    "tiny text"
+   ],
+   "sub": "Zoom in instead.",
+   "say": "Squinting at tiny text on a website? Zoom in instead.",
+   "pad": 0.3
+  },
+  {
+   "type": "tip",
+   "tag": "ZOOM IN",
+   "chip": "WINDOWS",
+   "title": "Make it bigger",
+   "code": "Ctrl + Plus",
+   "body": "Press again to zoom more.",
+   "say": "Hold Control and press the plus key. Press again to zoom in more.",
+   "shown": "Hold Ctrl and press the plus key.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "ZOOM OUT",
+   "chip": "WINDOWS",
+   "title": "Make it smaller",
+   "code": "Ctrl + Minus",
+   "body": "See more of the page at once.",
+   "say": "Control and minus zooms back out, so you see more of the page.",
+   "shown": "Ctrl and minus zooms out.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "RESET",
+   "chip": "WINDOWS",
+   "title": "Back to normal",
+   "code": "Ctrl + 0",
+   "body": "Resets the page size.",
+   "say": "Control and zero puts the page back to normal size.",
+   "shown": "Ctrl and 0 resets the size.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "ON A MAC",
+   "left": {
+    "title": "Windows",
+    "text": "Use the Ctrl key."
+   },
+   "right": {
+    "title": "Mac",
+    "text": "Use the Cmd key."
+   },
+   "say": "On a Mac, use the Command key instead of Control.",
+   "shown": "On a Mac, use the Cmd key instead of Ctrl.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this shortcut. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}
