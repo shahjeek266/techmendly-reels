@@ -59,18 +59,14 @@
    "pad": 0.5
   },
   {
-   "type": "compare",
+   "type": "tip",
    "tag": "ON A MAC",
-   "left": {
-    "title": "Windows",
-    "text": "Use the Ctrl key."
-   },
-   "right": {
-    "title": "Mac",
-    "text": "Use the Cmd key."
-   },
+   "chip": "MAC",
+   "title": "Use Cmd instead of Ctrl",
+   "code": "Cmd + Plus",
+   "body": "Cmd + Minus zooms out, Cmd + 0 resets.",
    "say": "On a Mac, use the Command key instead of Control.",
-   "shown": "On a Mac, use the Cmd key instead of Ctrl.",
+   "shown": "On a Mac, use Cmd instead of Ctrl.",
    "pad": 0.5
   },
   {

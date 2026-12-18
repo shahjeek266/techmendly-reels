@@ -483,6 +483,10 @@
     {
       "id": "reel-83-wp-remove-old-users",
       "status": "pending"
+    },
+    {
+      "id": "reel-84-browser-zoom",
+      "status": "pending"
     }
   ]
 }
