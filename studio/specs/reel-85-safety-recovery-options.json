@@ -43,20 +43,18 @@
     "Remove old ones"
    ],
    "say": "Open your account's security settings. Check the recovery email and phone number. Remove old ones you no longer use.",
-   "pad": 0.5
+   "pad": 0.5,
+   "shown": "Open security settings. Check recovery email and phone. Remove old ones."
   },
   {
-   "type": "compare",
+   "type": "tip",
    "tag": "START WITH",
-   "left": {
-    "title": "Main email",
-    "text": "Other resets arrive here."
-   },
-   "right": {
-    "title": "Then the rest",
-    "text": "Banking, shops, social."
-   },
-   "say": "Start with your main email, because other password resets arrive there. Then check the rest.",
+   "chip": "PRIORITY",
+   "title": "Your main email first",
+   "code": "Main email",
+   "body": "Other password resets arrive there.",
+   "say": "Start with your main email, because other password resets arrive there. Then check banking, shops and social accounts.",
+   "shown": "Start with your main email, then the rest.",
    "pad": 0.5
   },
   {
