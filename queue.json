@@ -511,6 +511,10 @@
     {
       "id": "reel-88-safety-passphrase",
       "status": "pending"
+    },
+    {
+      "id": "reel-89-auto-new-post-alert",
+      "status": "pending"
     }
   ]
 }
