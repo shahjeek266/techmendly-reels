@@ -1,0 +1,96 @@
+{
+ "id": "reel-89-auto-new-post-alert",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "New blog post?",
+   "Get pinged",
+   "automatically"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Free, in 3 steps"
+ },
+ "caption": "Know the moment a site publishes something new. \ud83d\udd14\n\n1. Trigger: new item in an RSS feed\n2. Action: send yourself an email\n3. Test it, then turn it on\n\nA tool like Zapier or Make can do this (free plans have limits). Most blogs have a feed ending in /feed.\n\nFollow @techmendly for a new tech tip every day.\n\n#automation #nocode #zapier #make #rss #productivity #workflow #blogging #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AUTOMATION",
+   "text": "Still refreshing a website to see new posts?",
+   "hl": [
+    "new posts"
+   ],
+   "sub": "Let it tell you.",
+   "say": "Still refreshing a website to see new posts? Let it tell you.",
+   "pad": 0.3
+  },
+  {
+   "type": "flow",
+   "tag": "THE FLOW",
+   "title": "Automation tool",
+   "cards": [
+    {
+     "kind": "Trigger",
+     "title": "New feed item",
+     "sub": "RSS feed",
+     "icon": "R",
+     "color": "purple"
+    },
+    {
+     "kind": "Action",
+     "title": "Send an email alert",
+     "sub": "Title and link",
+     "icon": "@",
+     "color": "orange"
+    }
+   ],
+   "say": "Open a tool like Zapier or Make. Choose a trigger, a new item in an R S S feed. Then add an action, email yourself.",
+   "pad": 0.5
+  },
+  {
+   "type": "flow",
+   "tag": "TURN IT ON",
+   "title": "Automation tool",
+   "cards": [
+    {
+     "kind": "Trigger",
+     "title": "New feed item",
+     "sub": "RSS feed",
+     "icon": "R",
+     "color": "purple"
+    },
+    {
+     "kind": "Action",
+     "title": "Send an email alert",
+     "sub": "Title and link",
+     "icon": "@",
+     "color": "orange"
+    }
+   ],
+   "toggle": {
+    "label": "Automation",
+    "done": "Alerts are on."
+   },
+   "say": "Test it, then turn it on. Every new post sends you an email with the link.",
+   "pad": 0.8
+  },
+  {
+   "type": "tip",
+   "tag": "GOOD TO KNOW",
+   "chip": "TIP",
+   "title": "Find the feed",
+   "body": "Many blogs publish a feed at their web address plus slash feed.",
+   "say": "Many blogs publish a feed at their web address plus slash feed.",
+   "shown": "Many blogs publish a feed at their web address plus /feed.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for later. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

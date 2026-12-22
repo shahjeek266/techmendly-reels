@@ -1,0 +1,74 @@
+{
+ "id": "reel-87-ai-change-tone",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Same message,",
+   "different tone",
+   "Ask AI"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "AI tip"
+ },
+ "caption": "Your draft is fine. The tone is off. \u270d\ufe0f\n\nPrompt: \"Rewrite this in a warm, friendly tone. Keep it under 80 words.\"\nTry: formal, calm, confident, or short and direct.\n\nAlways read it before you send.\n\nFollow @techmendly for a new tech tip every day.\n\n#ai #chatgpt #claude #aitools #aitips #writing #email #communication #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AI TIP",
+   "text": "Your message sounds too harsh. Fix it in seconds.",
+   "hl": [
+    "too harsh"
+   ],
+   "sub": "Ask AI to change the tone.",
+   "say": "Your message sounds too harsh. Fix it in seconds. Ask AI to change the tone.",
+   "pad": 0.3
+  },
+  {
+   "type": "chat",
+   "tag": "TRY THIS",
+   "title": "AI Assistant",
+   "user": "Rewrite this in a warm, friendly tone. Keep the facts.",
+   "reply": "Hi Sam, thanks for waiting!\nYour order ships Friday.\nHappy to help if you need anything else.",
+   "hl": [
+    "warm, friendly"
+   ],
+   "say": "Paste your draft and name the tone you want. Warm and friendly. Keep the facts.",
+   "pad": 1.0
+  },
+  {
+   "type": "compare",
+   "tag": "TRY OTHER TONES",
+   "left": {
+    "title": "Formal",
+    "text": "For clients and official emails"
+   },
+   "right": {
+    "title": "Friendly",
+    "text": "For customers and teammates"
+   },
+   "say": "Need a different feel? Ask for formal for clients, or friendly for customers and teammates.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "HOW",
+   "title": "Tone, then check",
+   "items": [
+    "Paste your draft",
+    "Name the tone you want",
+    "Read it before sending"
+   ],
+   "say": "Paste your draft. Name the tone you want. And always read it before you send.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your next tricky email. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

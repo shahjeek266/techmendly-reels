@@ -1,0 +1,65 @@
+{
+ "id": "reel-86-wp-two-factor",
+ "theme": "teal",
+ "cover": {
+  "lines": [
+   "Protect your",
+   "WordPress",
+   "login"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "WordPress tip"
+ },
+ "caption": "A password alone is a weak lock. \ud83d\udd10\n\n1. Install a reputable two-factor plugin\n2. Scan the QR code with an authenticator app\n3. Save your backup codes somewhere safe\n\nTest it in a private window before you log out.\n\nFollow @techmendly for a new tech tip every day.\n\n#wordpress #wpadmin #security #twofactor #2fa #websecurity #wordpresstips #website #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "WORDPRESS",
+   "text": "One stolen password shouldn't unlock your whole site.",
+   "hl": [
+    "stolen password"
+   ],
+   "sub": "Add a second lock.",
+   "say": "One stolen password shouldn't unlock your whole site. Add a second lock.",
+   "pad": 0.3
+  },
+  {
+   "type": "steps",
+   "tag": "HOW",
+   "title": "Two-factor login",
+   "items": [
+    "Install a trusted 2FA plugin",
+    "Scan the QR with an app",
+    "Save your backup codes"
+   ],
+   "say": "Install a trusted two-factor plugin. Scan its QR code with an authenticator app. Then save your backup codes.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "IMPORTANT",
+   "chip": "BACKUP",
+   "title": "Keep backup codes safe",
+   "body": "They get you back in if your phone is lost.",
+   "say": "Keep those backup codes somewhere safe. They get you back in if your phone is lost.",
+   "pad": 0.5
+  },
+  {
+   "type": "myth_fact",
+   "tag": "REMEMBER",
+   "myth": "A strong password is enough.",
+   "fact": "With a second step, a stolen password alone isn't enough.",
+   "say": "A strong password is good, but with a second step, a stolen password alone isn't enough.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your next site check. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

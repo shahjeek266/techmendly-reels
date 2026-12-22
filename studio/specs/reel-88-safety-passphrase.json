@@ -1,0 +1,71 @@
+{
+ "id": "reel-88-safety-passphrase",
+ "theme": "dark",
+ "cover": {
+  "lines": [
+   "Longer beats",
+   "trickier",
+   "Use a passphrase"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Safety tip"
+ },
+ "caption": "Length matters more than tricky symbols. \ud83d\udd11\n\nUse 4 or more random words, like a short sentence only you know. Don't use a famous quote or song line.\n\nUse a different one for every account, and let a password manager remember them.\n\nFollow @techmendly for a new tech tip every day.\n\n#cybersecurity #passwords #passphrase #onlinesafety #privacy #infosec #security #techtips #staysafe #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "SAFETY",
+   "text": "A long password beats a tricky short one.",
+   "hl": [
+    "long password"
+   ],
+   "sub": "Try a passphrase.",
+   "say": "A long password beats a tricky short one. Try a passphrase.",
+   "pad": 0.3
+  },
+  {
+   "type": "compare",
+   "tag": "WHICH IS BETTER",
+   "left": {
+    "title": "Short and tricky",
+    "text": "Hard to remember, easier to crack"
+   },
+   "right": {
+    "title": "Four random words",
+    "text": "Easy to remember, much harder to crack"
+   },
+   "say": "A short, tricky password is hard to remember and easier to crack. Four random words are easier to remember and much harder to crack.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "HOW",
+   "title": "Build a passphrase",
+   "items": [
+    "Pick 4 or more random words",
+    "Skip quotes and song lines",
+    "Never reuse it elsewhere"
+   ],
+   "say": "Pick four or more random words. Skip famous quotes and song lines. And never reuse it on another account.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "BEST WITH",
+   "chip": "HELPER",
+   "title": "Let a password manager do the rest",
+   "body": "Remember one passphrase. The manager stores the others.",
+   "say": "Then let a password manager remember the rest. You only need to remember one strong passphrase.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your next password change. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

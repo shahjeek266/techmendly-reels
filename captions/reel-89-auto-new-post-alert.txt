@@ -1,0 +1,11 @@
+Know the moment a site publishes something new. 🔔
+
+1. Trigger: new item in an RSS feed
+2. Action: send yourself an email
+3. Test it, then turn it on
+
+A tool like Zapier or Make can do this (free plans have limits). Most blogs have a feed ending in /feed.
+
+Follow @techmendly for a new tech tip every day.
+
+#automation #nocode #zapier #make #rss #productivity #workflow #blogging #techtips #techmendly

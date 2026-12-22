@@ -1,0 +1,11 @@
+A password alone is a weak lock. 🔐
+
+1. Install a reputable two-factor plugin
+2. Scan the QR code with an authenticator app
+3. Save your backup codes somewhere safe
+
+Test it in a private window before you log out.
+
+Follow @techmendly for a new tech tip every day.
+
+#wordpress #wpadmin #security #twofactor #2fa #websecurity #wordpresstips #website #techtips #techmendly
