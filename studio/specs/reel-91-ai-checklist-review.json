@@ -1,0 +1,68 @@
+{
+ "id": "reel-91-ai-checklist-review",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Is your draft",
+   "really ready?",
+   "Give AI a checklist"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "AI tip"
+ },
+ "caption": "Make AI review your work against your own rules. \u2705\n\nPrompt: \"Check this draft against my list: clear subject line, one request, under 100 words. Tell me which items fail.\"\n\nYou set the standard. AI checks it.\n\nFollow @techmendly for a new tech tip every day.\n\n#ai #chatgpt #claude #aitools #aitips #productivity #writing #email #prompts #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AI TIP",
+   "text": "Not sure your draft is good enough to send?",
+   "hl": [
+    "good enough"
+   ],
+   "sub": "Give AI a checklist.",
+   "say": "Not sure your draft is good enough to send? Give AI a checklist.",
+   "pad": 0.3
+  },
+  {
+   "type": "chat",
+   "tag": "TRY THIS",
+   "title": "AI Assistant",
+   "user": "Check my draft against: clear subject, one request, under 100 words.",
+   "reply": "Subject: clear.\nRequest: two found. Keep one.\nLength: 130 words. Cut 30.",
+   "hl": [
+    "Check my draft"
+   ],
+   "say": "Paste your draft and your checklist. Ask AI to check it against your list.",
+   "pad": 1.0
+  },
+  {
+   "type": "steps",
+   "tag": "HOW",
+   "title": "Review with a checklist",
+   "items": [
+    "Write 3 simple rules",
+    "Paste your draft",
+    "Ask which rules fail"
+   ],
+   "say": "Write three simple rules. Paste your draft. Then ask which rules fail.",
+   "pad": 0.5
+  },
+  {
+   "type": "myth_fact",
+   "tag": "REMEMBER",
+   "myth": "AI should decide what good means.",
+   "fact": "You set the rules. AI just checks them.",
+   "say": "Do not let AI decide what good means. You set the rules. AI just checks them.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this before your next big email. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}
