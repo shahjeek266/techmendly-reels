@@ -1,0 +1,64 @@
+{
+ "id": "reel-93-safety-padlock-myth",
+ "theme": "dark",
+ "cover": {
+  "lines": [
+   "Padlock icon",
+   "means safe site?",
+   "Not quite"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Safety"
+ },
+ "caption": "A padlock does not mean a site is trustworthy. \ud83d\udd12\n\nThe padlock means your connection to the site is encrypted. It does not tell you who runs the site.\n\nCheck: the exact web address, who the business is, and how you are asked to pay.\n\nFollow @techmendly for a new tech tip every day.\n\n#cybersecurity #onlinesafety #scams #phishing #internetsafety #privacy #staysafeonline #https #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "ONLINE SAFETY",
+   "text": "Padlock in the address bar? That does not mean safe.",
+   "hl": [
+    "does not mean safe"
+   ],
+   "sub": "Here is what it means.",
+   "say": "Padlock in the address bar? That does not mean safe. Here is what it means.",
+   "pad": 0.3
+  },
+  {
+   "type": "myth_fact",
+   "tag": "MYTH VS FACT",
+   "myth": "The padlock means the site is trustworthy.",
+   "fact": "It only means your connection to the site is encrypted.",
+   "say": "Many people think the padlock means a site is trustworthy. It only means your connection to the site is encrypted.",
+   "pad": 0.5
+  },
+  {
+   "type": "stat",
+   "tag": "WHY",
+   "big": "Anyone",
+   "label": "can get a padlock for their site, even scammers.",
+   "say": "Anyone can get a padlock for their site. Even scammers.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "CHECK THIS",
+   "title": "Before you trust a site",
+   "items": [
+    "Read the exact web address",
+    "Find who runs the business",
+    "Be careful with odd payment ways"
+   ],
+   "say": "Read the exact web address. Find out who runs the business. And be careful if you are asked to pay in an odd way.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this and share it with a friend. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}
