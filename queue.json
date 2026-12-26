@@ -523,6 +523,10 @@
     {
       "id": "reel-89-auto-new-post-alert",
       "status": "pending"
+    },
+    {
+      "id": "reel-90-wp-featured-image",
+      "status": "pending"
     }
   ]
 }

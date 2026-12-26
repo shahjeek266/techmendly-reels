@@ -87,6 +87,8 @@
 - WordPress: review and remove old admin users [reel-83-wp-remove-old-users]
 - Browser zoom shortcuts (Ctrl/Cmd + plus, minus, 0) [reel-84-browser-zoom]
 - Check account recovery email/phone is current [reel-85-safety-recovery-options]- WordPress: two-factor login with a plugin [reel-86-wp-two-factor]- Ask AI to change the tone of your message [reel-87-ai-change-tone]- Use a long passphrase of random words [reel-88-safety-passphrase]- No-code: email alert for a new blog post (RSS) [reel-89-auto-new-post-alert]
+- WordPress: set a featured image on posts [reel-90-wp-featured-image]
+
 ## Idea bank (pick fresh ones; add more yourself)
 AI (already used 'who/what/how' and 'show an example'; avoid near-duplicates): make AI ask you questions first; ask AI to critique its own answer; give AI an example of the format you want; use AI to summarize a long PDF or email safely; AI for meeting notes and action items; "act as an editor" proofreading prompt; why AI makes things up and how to check; keep private data out of AI chats; compare AI answers by asking the same prompt twice; turn rough notes into a clean email.
 WordPress: white screen of death first steps; WordPress site slow, 3 quick wins; lock out of wp-admin, how to get back in; update plugins safely (backup first); find which plugin breaks the site (deactivate method); stop spam comments; change permalink structure safely; why images are huge and how to compress; fix "briefly unavailable for scheduled maintenance"; two-factor login for WordPress.

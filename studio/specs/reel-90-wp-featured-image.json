@@ -1,0 +1,80 @@
+{
+ "id": "reel-90-wp-featured-image",
+ "theme": "light",
+ "cover": {
+  "lines": [
+   "Posts look bare",
+   "when shared?",
+   "Add this"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "WordPress"
+ },
+ "caption": "Give every post a face. \ud83d\uddbc\ufe0f\n\n1. Open the post in the editor\n2. Open the post settings sidebar\n3. Find Featured image and click Set featured image\n\nUse a clear, wide picture, and add alt text.\n\nFollow @techmendly for a new tech tip every day.\n\n#wordpress #wordpresstips #blogging #website #webdesign #contentcreator #seo #smallbusiness #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "WORDPRESS",
+   "text": "Your blog posts look bare in lists and shares?",
+   "hl": [
+    "look bare"
+   ],
+   "sub": "Set a featured image.",
+   "say": "Your blog posts look bare in lists and shares? Set a featured image.",
+   "pad": 0.3
+  },
+  {
+   "type": "myth_fact",
+   "tag": "WHY IT MATTERS",
+   "myth": "The picture inside the post is enough.",
+   "fact": "Themes and social shares often use the featured image.",
+   "say": "A picture inside the post is not always enough. Many themes and social shares use the featured image.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "HOW",
+   "title": "Set a featured image",
+   "items": [
+    "Open the post editor",
+    "Open the settings sidebar",
+    "Click Set featured image",
+    "Pick or upload a picture"
+   ],
+   "say": "Open the post in the editor. Open the settings sidebar. Click set featured image. Then pick or upload a picture.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "PICK WELL",
+   "left": {
+    "title": "Avoid",
+    "text": "Tiny, blurry or huge files"
+   },
+   "right": {
+    "title": "Good",
+    "text": "Clear, wide, light file size"
+   },
+   "say": "Avoid tiny, blurry or huge files. Choose a clear, wide picture with a light file size.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "BONUS",
+   "chip": "ACCESSIBILITY",
+   "title": "Add alt text",
+   "body": "A short description helps screen readers.",
+   "say": "Bonus. Add alt text, a short description that helps screen readers.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your next post. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}
