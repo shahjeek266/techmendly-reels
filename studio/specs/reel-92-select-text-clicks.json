@@ -1,0 +1,83 @@
+{
+ "id": "reel-92-select-text-clicks",
+ "theme": "teal",
+ "cover": {
+  "lines": [
+   "Stop dragging",
+   "to select text",
+   "Just click"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Shortcut"
+ },
+ "caption": "Select text faster with your mouse. \ud83d\uddb1\ufe0f\n\nDouble-click: selects one word\nTriple-click: selects the whole paragraph\n\nThen copy with Ctrl + C (Mac: Cmd + C).\n\nWorks in most browsers and documents.\n\nFollow @techmendly for a new tech tip every day.\n\n#shortcuts #productivity #lifehack #windows #mac #browser #copypaste #timesaver #techtips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "SHORTCUT",
+   "text": "Still dragging your mouse to select text?",
+   "hl": [
+    "dragging"
+   ],
+   "sub": "There is a faster way.",
+   "say": "Still dragging your mouse to select text? There is a faster way.",
+   "pad": 0.3
+  },
+  {
+   "type": "tip",
+   "tag": "ONE WORD",
+   "chip": "MOUSE",
+   "title": "Select a word",
+   "code": "Double-click",
+   "body": "Click twice quickly on the word.",
+   "say": "Double-click on a word to select just that word.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "WHOLE PARAGRAPH",
+   "chip": "MOUSE",
+   "title": "Select a paragraph",
+   "code": "Triple-click",
+   "body": "Click three times quickly.",
+   "say": "Triple-click anywhere in a paragraph to select all of it.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "COMPARE",
+   "left": {
+    "title": "Dragging",
+    "text": "Slow and easy to miss"
+   },
+   "right": {
+    "title": "Clicking",
+    "text": "Fast and exact"
+   },
+   "say": "Dragging is slow and easy to miss. Clicking is fast and exact.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "THEN",
+   "title": "Select, then copy",
+   "items": [
+    "Double or triple-click",
+    "Press Ctrl + C to copy",
+    "Press Ctrl + V to paste"
+   ],
+   "shown": "Mac: use Cmd instead of Ctrl",
+   "say": "Select your text, press control C to copy, and control V to paste. On a Mac, use the command key.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this one. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

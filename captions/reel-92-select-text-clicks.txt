@@ -1,0 +1,12 @@
+Select text faster with your mouse. 🖱️
+
+Double-click: selects one word
+Triple-click: selects the whole paragraph
+
+Then copy with Ctrl + C (Mac: Cmd + C).
+
+Works in most browsers and documents.
+
+Follow @techmendly for a new tech tip every day.
+
+#shortcuts #productivity #lifehack #windows #mac #browser #copypaste #timesaver #techtips #techmendly
