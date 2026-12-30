@@ -17,12 +17,12 @@
   {
    "type": "hook",
    "tag": "ONLINE SAFETY",
-   "text": "Used a shared computer? Your accounts may still be open.",
+   "text": "Used a shared computer? Sign out properly.",
    "hl": [
-    "still be open"
+    "Sign out"
    ],
-   "sub": "Here is how to be safe.",
-   "say": "Used a shared computer? Your accounts may still be open. Here is how to be safe.",
+   "sub": "Here is how to stay safe.",
+   "say": "Used a shared computer? Sign out properly. Here is how to stay safe.",
    "pad": 0.3
   },
   {

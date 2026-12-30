@@ -94,6 +94,7 @@
 - Save a reusable prompt template with blanks [reel-94-ai-prompt-template]
 - WordPress: delete Hello world, Sample Page and sample comment [reel-95-wp-delete-sample-content]
 - No-code: auto thank-you email for every form response [reel-96-auto-form-thank-you]
+- Shared computer: private window, skip Remember me, sign out [reel-97-safety-shared-computer]
 
 ## Idea bank (pick fresh ones; add more yourself)
 AI (already used 'who/what/how' and 'show an example'; avoid near-duplicates): make AI ask you questions first; ask AI to critique its own answer; give AI an example of the format you want; use AI to summarize a long PDF or email safely; AI for meeting notes and action items; "act as an editor" proofreading prompt; why AI makes things up and how to check; keep private data out of AI chats; compare AI answers by asking the same prompt twice; turn rough notes into a clean email.
