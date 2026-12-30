@@ -528,7 +528,9 @@
     },
     {
       "id": "reel-89-auto-new-post-alert",
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-12-30T06:57:15Z",
+      "permalink": "https://www.instagram.com/reel/DhkD0Cyiw63/"
     },
     {
       "id": "reel-90-wp-featured-image",
