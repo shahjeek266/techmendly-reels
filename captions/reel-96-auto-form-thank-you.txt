@@ -1,0 +1,11 @@
+Reply to every form response without lifting a finger. 💌
+
+1. Trigger: new form response
+2. Action: send an email to the person who filled it in
+3. Test it, then turn it on
+
+A tool like Zapier or Make can do this (free plans have limits). Keep the message short and honest, and say when you will reply.
+
+Follow @techmendly for a new tech tip every day.
+
+#automation #nocode #zapier #make #forms #productivity #workflow #smallbusiness #customerservice #techmendly
