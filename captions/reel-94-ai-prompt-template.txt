@@ -1,0 +1,9 @@
+Stop rewriting the same prompt. Save it once, reuse it forever. 📋
+
+Template: "Rewrite this for [reader]. Keep it under [length]. Tone: [tone]. Text: [paste here]"
+
+Save it in a notes app and fill in the blanks each time.
+
+Follow @techmendly for a new tech tip every day.
+
+#ai #chatgpt #claude #aitools #aitips #prompts #productivity #timesaver #workflow #techmendly

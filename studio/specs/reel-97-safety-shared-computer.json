@@ -1,0 +1,70 @@
+{
+ "id": "reel-97-safety-shared-computer",
+ "theme": "teal",
+ "cover": {
+  "lines": [
+   "Using a shared",
+   "computer?",
+   "Sign out first"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Online safety"
+ },
+ "caption": "On a library, hotel or friend's computer? Protect your accounts. \ud83d\udd12\n\n1. Open a private (incognito) window\n2. Never tick \"Remember me\" or save passwords\n3. Sign out of every account, then close the window\n\nIf possible, avoid banking on shared computers.\n\nFollow @techmendly for a new tech tip every day.\n\n#cybersecurity #onlinesafety #privacy #infosec #techtips #passwords #safetytips #digitalsafety #travel #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "ONLINE SAFETY",
+   "text": "Used a shared computer? Your accounts may still be open.",
+   "hl": [
+    "still be open"
+   ],
+   "sub": "Here is how to be safe.",
+   "say": "Used a shared computer? Your accounts may still be open. Here is how to be safe.",
+   "pad": 0.3
+  },
+  {
+   "type": "steps",
+   "tag": "BEFORE YOU LOG IN",
+   "title": "Open a private window",
+   "items": [
+    "Use a private or incognito window",
+    "Skip Remember me",
+    "Never save the password"
+   ],
+   "say": "Open a private window. Skip the Remember me box. And never let the browser save your password.",
+   "pad": 0.5
+  },
+  {
+   "type": "myth_fact",
+   "tag": "MYTH VS FACT",
+   "myth": "Closing the tab signs you out.",
+   "fact": "You must click Sign out. Then close the window.",
+   "say": "Closing the tab does not always sign you out. Click Sign out. Then close the window.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "BETTER HABIT",
+   "left": {
+    "title": "Risky",
+    "text": "Close the tab and walk away"
+   },
+   "right": {
+    "title": "Safer",
+    "text": "Sign out, close the window"
+   },
+   "say": "Do not just walk away. Sign out, then close the window.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this before your next trip. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

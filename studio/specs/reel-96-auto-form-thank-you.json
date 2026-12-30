@@ -1,0 +1,103 @@
+{
+ "id": "reel-96-auto-form-thank-you",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Thank every form",
+   "response",
+   "automatically"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "Free, in 3 steps"
+ },
+ "caption": "Reply to every form response without lifting a finger. \ud83d\udc8c\n\n1. Trigger: new form response\n2. Action: send an email to the person who filled it in\n3. Test it, then turn it on\n\nA tool like Zapier or Make can do this (free plans have limits). Keep the message short and honest, and say when you will reply.\n\nFollow @techmendly for a new tech tip every day.\n\n#automation #nocode #zapier #make #forms #productivity #workflow #smallbusiness #customerservice #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AUTOMATION",
+   "text": "Forgetting to reply to people who fill in your form?",
+   "hl": [
+    "reply"
+   ],
+   "sub": "Let it reply for you.",
+   "say": "Forgetting to reply to people who fill in your form? Let it reply for you.",
+   "pad": 0.3
+  },
+  {
+   "type": "flow",
+   "tag": "THE FLOW",
+   "title": "Automation tool",
+   "cards": [
+    {
+     "kind": "Trigger",
+     "title": "New form response",
+     "sub": "Your online form",
+     "icon": "F",
+     "color": "blue"
+    },
+    {
+     "kind": "Action",
+     "title": "Send a thank-you email",
+     "sub": "To the person",
+     "icon": "@",
+     "color": "orange"
+    }
+   ],
+   "say": "Open a tool like Zapier or Make. Choose a trigger, a new form response. Then add an action, send an email to that person.",
+   "pad": 0.5
+  },
+  {
+   "type": "flow",
+   "tag": "TURN IT ON",
+   "title": "Automation tool",
+   "cards": [
+    {
+     "kind": "Trigger",
+     "title": "New form response",
+     "sub": "Your online form",
+     "icon": "F",
+     "color": "blue"
+    },
+    {
+     "kind": "Action",
+     "title": "Send a thank-you email",
+     "sub": "To the person",
+     "icon": "@",
+     "color": "orange"
+    },
+    {
+     "kind": "Test",
+     "title": "Run a test",
+     "sub": "Use your own email",
+     "icon": "T",
+     "color": "green"
+    }
+   ],
+   "toggle": {
+    "label": "Turn on",
+    "done": "Thank-you emails are on"
+   },
+   "say": "Test it with your own email first. Then turn it on.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "TIP",
+   "chip": "Keep it short",
+   "title": "What to write",
+   "code": "Thanks! We will reply by Friday.",
+   "body": "Say when they will hear from you.",
+   "say": "Keep the message short. Say when they will hear from you, and keep that promise.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your own contact form. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

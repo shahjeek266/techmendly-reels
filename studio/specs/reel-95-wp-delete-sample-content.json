@@ -1,0 +1,80 @@
+{
+ "id": "reel-95-wp-delete-sample-content",
+ "theme": "light",
+ "cover": {
+  "lines": [
+   "Your new site still",
+   "says Hello world?",
+   "Delete it"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "WordPress fix"
+ },
+ "caption": "Clean up a fresh WordPress site in one minute. \ud83e\uddf9\n\n1. Posts > All Posts: move \"Hello world!\" to Trash\n2. Pages > All Pages: move \"Sample Page\" to Trash\n3. Check Comments for the default sample comment\n\nLeftover sample content makes a site look unfinished.\n\nFollow @techmendly for a new tech tip every day.\n\n#wordpress #wordpresstips #website #webdesign #smallbusiness #webdev #blogging #cms #websitetips #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "WORDPRESS",
+   "text": "Does your new site still say Hello world?",
+   "hl": [
+    "Hello world"
+   ],
+   "sub": "Clean it up in one minute.",
+   "say": "Does your new site still say Hello world? Clean it up in one minute.",
+   "pad": 0.3
+  },
+  {
+   "type": "myth_fact",
+   "tag": "MYTH VS FACT",
+   "myth": "Sample content is harmless.",
+   "fact": "It makes a live site look unfinished.",
+   "say": "Sample content looks harmless. But it makes a live site look unfinished.",
+   "pad": 0.5
+  },
+  {
+   "type": "steps",
+   "tag": "DO THIS",
+   "title": "Remove the sample content",
+   "items": [
+    "Posts: trash Hello world",
+    "Pages: trash Sample Page",
+    "Comments: trash the sample"
+   ],
+   "say": "In your dashboard, open Posts and trash Hello world. Open Pages and trash the Sample Page. Then check Comments for the sample comment.",
+   "pad": 0.5
+  },
+  {
+   "type": "compare",
+   "tag": "BEFORE AND AFTER",
+   "left": {
+    "title": "Before",
+    "text": "Hello world! and Sample Page"
+   },
+   "right": {
+    "title": "After",
+    "text": "Only your own real content"
+   },
+   "say": "Now visitors only see your own real content.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "TIP",
+   "chip": "Careful",
+   "title": "Check menus first",
+   "code": "Appearance > Menus",
+   "body": "Make sure no menu links to a deleted page.",
+   "say": "One tip. Check your menus first, so nothing links to a page you deleted.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your next site. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "reel-94-ai-prompt-template",
+ "theme": "walk",
+ "cover": {
+  "lines": [
+   "Typing the same",
+   "prompt again?",
+   "Save a template"
+  ],
+  "hl": [
+   2
+  ],
+  "pill": "AI tip"
+ },
+ "caption": "Stop rewriting the same prompt. Save it once, reuse it forever. \ud83d\udccb\n\nTemplate: \"Rewrite this for [reader]. Keep it under [length]. Tone: [tone]. Text: [paste here]\"\n\nSave it in a notes app and fill in the blanks each time.\n\nFollow @techmendly for a new tech tip every day.\n\n#ai #chatgpt #claude #aitools #aitips #prompts #productivity #timesaver #workflow #techmendly",
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "AI TIP",
+   "text": "Typing the same AI prompt over and over?",
+   "hl": [
+    "same AI prompt"
+   ],
+   "sub": "Save it as a template.",
+   "say": "Typing the same A I prompt over and over? Save it as a template.",
+   "pad": 0.3,
+   "shown": "Typing the same AI prompt over and over? Save it as a template."
+  },
+  {
+   "type": "chat",
+   "tag": "TRY THIS",
+   "title": "AI Assistant",
+   "user": "Rewrite this for a busy client. Under 80 words. Friendly tone.",
+   "reply": "Sure. Paste your text.\nI will keep it short,\nclear and friendly.",
+   "hl": [
+    "busy client"
+   ],
+   "say": "Write a prompt with blanks for the reader, the length and the tone.",
+   "pad": 1.0
+  },
+  {
+   "type": "steps",
+   "tag": "HOW",
+   "title": "Build your template",
+   "items": [
+    "Keep the parts that never change",
+    "Swap the rest for [blanks]",
+    "Save it in a notes app"
+   ],
+   "say": "Keep the parts that never change. Swap the rest for blanks. Then save it in a notes app.",
+   "pad": 0.5
+  },
+  {
+   "type": "tip",
+   "tag": "EXAMPLE",
+   "chip": "Template",
+   "title": "Fill in the blanks",
+   "code": "Rewrite for [reader].\nUnder [length]. Tone: [tone].",
+   "body": "Copy, fill in, send.",
+   "say": "Next time, copy it, fill in the blanks, and send. It takes ten seconds.",
+   "pad": 0.5
+  },
+  {
+   "type": "outro",
+   "text": "Follow @techmendly",
+   "sub": "A new tech tip every day",
+   "pad": 0.3,
+   "say": "Save this for your next email. Follow TechMendly for a new tech tip every day."
+  }
+ ]
+}
