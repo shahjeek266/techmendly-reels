@@ -1,0 +1,11 @@
+Clean up a fresh WordPress site in one minute. 🧹
+
+1. Posts > All Posts: move "Hello world!" to Trash
+2. Pages > All Pages: move "Sample Page" to Trash
+3. Check Comments for the default sample comment
+
+Leftover sample content makes a site look unfinished.
+
+Follow @techmendly for a new tech tip every day.
+
+#wordpress #wordpresstips #website #webdesign #smallbusiness #webdev #blogging #cms #websitetips #techmendly

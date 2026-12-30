@@ -551,6 +551,10 @@
     {
       "id": "reel-94-ai-prompt-template",
       "status": "pending"
+    },
+    {
+      "id": "reel-95-wp-delete-sample-content",
+      "status": "pending"
     }
   ]
 }
